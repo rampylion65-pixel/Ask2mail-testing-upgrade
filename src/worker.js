@@ -235,7 +235,7 @@ export default {async email(message, env, ctx) {
   console.error("Incoming email processing failed:", err?.stack || err);
   throw err;
  }
-, async fetch(req, env) {
+}, async fetch(req, env) {
   const corsH = getCors(req);
   if (req.method === "OPTIONS") return new Response(null, { headers: corsH });
 
