@@ -1,7 +1,12 @@
-name = "ask2mail"
+name = "ask2mail-testing-upgrade"
 main = "src/worker.js"
 compatibility_date = "2026-11-29"
 workers_dev = true
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
 
 [[d1_databases]]
 binding = "DB"
@@ -9,4 +14,3 @@ database_name = "ask2mail-db"
 database_id = "d11078c8-7439-4050-90b8-ac460303981b"
 
 [vars]
-# Set inbound secret separately: wrangler secret put INBOUND_SECRET
