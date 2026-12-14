@@ -1,0 +1,12 @@
+name = "ask2mail"
+main = "src/worker.js"
+compatibility_date = "2026-11-29"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ask2mail-db"
+database_id = "d11078c8-7439-4050-90b8-ac460303981b"
+
+[vars]
+# Set inbound secret separately: wrangler secret put INBOUND_SECRET
